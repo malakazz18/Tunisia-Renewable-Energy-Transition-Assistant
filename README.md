@@ -4,13 +4,6 @@ A document-grounded chatbot that answers questions about Tunisia's renewable
 energy incentive programs (PROSOL, PROSOL Elec, PROSOL Elec Économique) using
 Retrieval-Augmented Generation (RAG).
 
-## Project Overview
-
-Built for the AI Foundations / AI Agents formation — Project 2 (Documentary
-Chatbot). Instead of relying on an LLM's own (often outdated or invented)
-knowledge, this chatbot retrieves relevant passages from real government
-documents and answers strictly from that retrieved context.
-
 ## Problem / Motivation
 
 General-purpose LLMs don't reliably know the specifics of niche national
